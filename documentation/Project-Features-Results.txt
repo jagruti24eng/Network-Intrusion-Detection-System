@@ -1,0 +1,67 @@
+PROJECT FEATURES AND RESULTS
+
+1. INTRUSION DETECTION
+The system uses Suricata to analyze network traffic and detect suspicious activities.
+
+2. SSH DETECTION
+The system detects SSH connection attempts using custom rules.
+
+3. HTTP DETECTION
+The system identifies HTTP traffic using custom detection rules.
+
+4. ICMP DETECTION
+The system detects ICMP ping activity.
+
+5. LOG MANAGEMENT
+Suricata stores network events and alerts in JSON and text log files.
+
+6. SECURITY REPORTS
+Python scripts generate alert reports and incident response reports.
+
+7. SECURITY DASHBOARD
+The dashboard displays security alerts using charts, tables, and summary cards.
+
+8. AUTOMATIC RESPONSE SIMULATION
+The system identifies source IP addresses associated with alerts and generates simulated block candidates.
+
+TEST RESULTS:
+
+Total Events Recorded: 8
+Total Security Alerts: 3
+
+Detected Alerts:
+
+1. SSH Connection Attempt
+2. HTTP Traffic Detected
+3. ICMP Ping Detected
+
+Unique Source IP Addresses: 1
+
+Source IP Address:
+192.0.2.10
+
+Destination IP Address:
+192.0.2.20
+
+RESULT:
+
+The project successfully detected three types of network activities using Suricata custom rules during offline PCAP analysis.
+
+The generated alerts were stored in log files and displayed on the security dashboard.
+
+The automatic response feature generated a simulated block candidate report. Actual network blocking and live monitoring were not performed.
+
+ADDITIONAL VERIFICATION TEST:
+
+A separate verification test was performed using Suricata and the test PCAP file.
+
+Total Events in Verification Log: 7
+Total Security Alerts: 3
+
+Verified Detection Results:
+1. NIDS ALERT - ICMP Ping Detected
+2. NIDS ALERT - HTTP Traffic Detected
+3. NIDS ALERT - SSH Connection Attempt
+
+The verification test confirmed that all three custom detection rules work successfully during offline PCAP analysis.
+

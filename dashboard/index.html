@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIDS Security Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script><style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+h1 { color: #38bdf8; }
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 130px;
+}
+
+.number {
+    font-size: 30px;
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.chart-box, .events {
+    background: #1e293b;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 600px;
+}
+
+.event {
+    padding: 12px;
+    margin: 8px;
+    background: #334155;
+    border-radius: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    color: white;
+    min-width: 600px;
+}
+
+th, td {
+    border: 1px solid #64748b;
+    padding: 10px;
+}
+
+th { background: #2563eb; }
+
+</style></head><body><h1>NIDS Security Dashboard</h1>
+<p>Network Intrusion Detection System</p><div class="cards">
+<div class="card"><h3>Total Alerts</h3><div class="number">0</div></div>
+<div class="card"><h3>ICMP Alerts</h3><div class="number">0</div></div>
+<div class="card"><h3>SSH Alerts</h3><div class="number">0</div></div>
+<div class="card"><h3>HTTP Alerts</h3><div class="number">0</div></div>
+</div><div class="chart-box">
+<h2>Alert Statistics</h2>
+<canvas id="barChart"></canvas>
+</div><div class="chart-box">
+<h2>Alert Distribution</h2>
+<canvas id="pieChart"></canvas>
+</div><div class="chart-box">
+<h2>System Security Status</h2>
+<h3 style="color:#22c55e;"> Offline PCAP Analysis Completed</h3>
+<p>Total Security Alerts: <span id="totalSecurity">0</span></p>
+<p>High Risk: <span id="highRisk">0</span></p>
+<p>Medium Risk: <span id="mediumRisk">0</span></p>
+<p>Low Risk: <span id="lowRisk">0</span></p>
+</div><div class="chart-box">
+<h2>Security Activity Summary</h2>
+<p>Total Events Analyzed: <span id="totalEvents">0</span></p>
+<p>Total Alerts Detected: <span id="summaryAlerts">0</span></p>
+<p>Normal Events: <span id="normalEvents">0</span></p>
+</div><div class="chart-box">
+<h2>Recent Security Alerts</h2>
+<div id="recentAlerts">Loading...</div>
+</div><div class="events">
+<h2>Detected Security Events</h2>
+<div id="eventList">Loading alerts...</div>
+</div><div class="chart-box">
+<h2>Alert Details Table</h2>
+<div style="overflow-x:auto;">
+<table>
+<thead>
+<tr>
+<th>Timestamp</th>
+<th>Source IP</th>
+<th>Destination IP</th>
+<th>Protocol</th>
+<th>Alert Message</th>
+<th>Risk Level</th>
+</tr>
+</thead>
+<tbody id="alertTable">
+<tr><td colspan="6">Loading Alerts...</td></tr>
+</tbody>
+</table>
+</div>
+</div><script>
+fetch('eve-report.json')
+.then(response => {
+    if (!response.ok) throw new Error("JSON file not found");
+    return response.text();
+})
+.then(data => {
+
+    const records = data.trim().split('\n')
+    .filter(line => line.trim())
+    .map(line => JSON.parse(line));
+
+    const alerts = records.filter(item =>
+        item.event_type === 'alert'
+    );
+
+    const icmp = alerts.filter(a =>
+        a.proto === 'ICMP' || a.proto === 'ICMPv4'
+    ).length;
+
+    const ssh = alerts.filter(a => a.dest_port === 22).length;
+    const http = alerts.filter(a => a.dest_port === 80).length;
+
+    const numbers = document.querySelectorAll('.number');
+    numbers[0].innerText = alerts.length;
+    numbers[1].innerText = icmp;
+    numbers[2].innerText = ssh;
+    numbers[3].innerText = http;
+
+    const high = alerts.filter(a => a.alert?.severity === 1).length;
+    const medium = alerts.filter(a => a.alert?.severity === 2).length;
+    const low = alerts.filter(a => a.alert?.severity === 3).length;
+
+    document.getElementById('totalSecurity').innerText = alerts.length;
+    document.getElementById('highRisk').innerText = high;
+    document.getElementById('mediumRisk').innerText = medium;
+    document.getElementById('lowRisk').innerText = low;
+
+    document.getElementById('totalEvents').innerText = records.length;
+    document.getElementById('summaryAlerts').innerText = alerts.length;
+    document.getElementById('normalEvents').innerText =
+        records.length - alerts.length;
+
+    const chartData = [icmp, ssh, http];
+
+    new Chart(document.getElementById('barChart'), {
+        type: 'bar',
+        data: {
+            labels: ['ICMP', 'SSH', 'HTTP'],
+            datasets: [{
+                label: 'Total Alerts',
+                data: chartData,
+                backgroundColor: ['#38bdf8','#22c55e','#f59e0b']
+            }]
+        }
+    });
+
+    new Chart(document.getElementById('pieChart'), {
+        type: 'pie',
+        data: {
+            labels: ['ICMP','SSH','HTTP'],
+            datasets: [{
+                data: chartData,
+                backgroundColor: ['#38bdf8','#22c55e','#f59e0b']
+            }]
+        }
+    });
+
+    const table = document.getElementById('alertTable');
+    table.innerHTML = '';
+
+    alerts.forEach(alert => {
+        const row = document.createElement('tr');
+        const severity = alert.alert?.severity;
+
+        const risk = severity === 1 ? 'HIGH' :
+                     severity === 2 ? 'MEDIUM' :
+                     severity === 3 ? 'LOW' : 'UNKNOWN';
+
+        [
+            alert.timestamp,
+            alert.src_ip,
+            alert.dest_ip,
+            alert.proto,
+            alert.alert?.signature,
+            risk
+        ].forEach(value => {
+            const cell = document.createElement('td');
+            cell.textContent = value ?? '-';
+            row.appendChild(cell);
+        });
+
+        table.appendChild(row);
+    });
+
+    const recentList = document.getElementById('recentAlerts');
+    recentList.innerHTML = '';
+
+    alerts.slice(-5).reverse().forEach(alert => {
+        const item = document.createElement('div');
+        item.className = 'event';
+        item.textContent =
+            ' ' + alert.alert?.signature + ' | ' + alert.timestamp;
+        recentList.appendChild(item);
+    });
+
+    const eventList = document.getElementById('eventList');
+    eventList.innerHTML = '';
+
+    alerts.forEach(alert => {
+        const event = document.createElement('div');
+        event.className = 'event';
+        event.textContent = ' ' + alert.alert?.signature;
+        eventList.appendChild(event);
+    });
+
+})
+.catch(error => {
+    document.getElementById('eventList').textContent =
+        'Error loading alerts: ' + error.message;
+    console.error(error);
+});
+</script></body>
+</html>

@@ -1,0 +1,30 @@
+PROJECT LIMITATIONS
+
+1. The current system performs offline PCAP file analysis.
+2. Live network traffic monitoring is not implemented because of environment permission restrictions.
+3. Automatic IP blocking is simulated only.
+4. The system uses predefined custom detection rules.
+5. The project has been tested using generated sample network traffic.
+
+FUTURE SCOPE
+
+1. Implement live network traffic monitoring on a supported Linux system.
+2. Integrate actual firewall-based IP blocking in a controlled environment.
+3. Add more intrusion detection rules.
+4. Improve the dashboard with real-time alert updates.
+5. Add email notifications for security alerts.
+6. Improve threat analysis and reporting.
+
+CONCLUSION
+
+The Network Intrusion Detection System project demonstrates how Suricata can be used to detect network activities through custom detection rules.
+
+The system successfully detected SSH connection attempts, HTTP traffic, and ICMP ping activity during offline PCAP analysis.
+
+Python scripts were used to generate security reports and simulate automatic response actions.
+
+A web-based dashboard was developed to display security alerts and provide a visual summary of detected events.
+
+This project helped in understanding network security, intrusion detection, traffic analysis, log management, and incident response.
+
+The project can be further improved by implementing live monitoring and actual firewall integration on a supported system.

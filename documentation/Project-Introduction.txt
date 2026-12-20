@@ -1,0 +1,38 @@
+PROJECT TITLE:
+Network Intrusion Detection System (NIDS)
+
+PROJECT INTRODUCTION:
+
+A Network Intrusion Detection System (NIDS) is a security system used to monitor network traffic and detect suspicious or malicious activities.
+
+This project uses Suricata, an open-source Network Intrusion Detection System, to analyze network traffic and identify potential security threats.
+
+The system uses custom detection rules to identify SSH connection attempts, HTTP traffic, and ICMP ping activity.
+
+The detected events are stored in JSON log files and used to generate security reports. A web-based dashboard displays the detected alerts and provides a visual summary of security events.
+
+The project also includes an incident response report and a simulated automatic response mechanism.
+
+PROJECT OBJECTIVES:
+
+1. To understand network intrusion detection.
+2. To configure and use Suricata.
+3. To detect suspicious network activities.
+4. To create custom detection rules.
+5. To generate security alerts and reports.
+6. To display security events using a dashboard.
+7. To simulate automatic incident response.
+
+TOOLS AND TECHNOLOGIES:
+
+1. Suricata
+2. Python
+3. HTML
+4. CSS
+5. JavaScript
+6. Chart.js
+7. Android Terminal Environment
+
+PROJECT SCOPE:
+
+This project demonstrates offline network traffic analysis using PCAP files. Live network monitoring and actual IP blocking are not implemented in the current environment.

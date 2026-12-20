@@ -1,0 +1,148 @@
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in USER mode
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: cpu: CPUs/cores online: 8
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: suricata: Setting engine mode to IDS mode by default
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: exception-policy: master exception-policy set to: auto
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: logopenfile: fast output device (regular) initialized: fast.log
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[21869 - Suricata-Main] 2026-12-20 14:43:38 Info: logopenfile: stats output device (regular) initialized: stats.log
+[21869 - Suricata-Main] 2026-12-20 14:44:12 Info: detect: 2 rule files processed. 53734 rules successfully loaded, 0 rules failed, 0
+[21869 - Suricata-Main] 2026-12-20 14:44:12 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[21869 - Suricata-Main] 2026-12-20 14:44:12 Info: detect: 53739 signatures processed. 1302 are IP-only rules, 4556 are inspecting packet payload, 47646 inspect application layer, 108 are decoder event only
+[21901 - RX#01] 2026-12-20 14:45:15 Info: pcap: Starting file run for test_traffic.pcap
+[21901 - RX#01] 2026-12-20 14:45:15 Info: pcap: pcap file test_traffic.pcap end of file reached (pcap err code 0)
+[21869 - Suricata-Main] 2026-12-20 14:45:15 Notice: threads: Threads created -> RX: 1 W: 8 FM: 1 FR: 1   Engine started.
+[21869 - Suricata-Main] 2026-12-20 14:45:15 Notice: suricata: Signal Received.  Stopping engine.
+[21869 - Suricata-Main] 2026-12-20 14:45:15 Info: suricata: time elapsed 0.290s
+[21901 - RX#01] 2026-12-20 14:45:15 Notice: pcap: read 1 file, 3 packets, 126 bytes
+[21869 - Suricata-Main] 2026-12-20 14:45:15 Info: counters: Alerts: 0
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in USER mode
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: cpu: CPUs/cores online: 8
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: suricata: Setting engine mode to IDS mode by default
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: exception-policy: master exception-policy set to: auto
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: logopenfile: fast output device (regular) initialized: fast.log
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[22696 - Suricata-Main] 2026-12-20 14:49:44 Info: logopenfile: stats output device (regular) initialized: stats.log
+[22696 - Suricata-Main] 2026-12-20 14:50:19 Info: detect: 2 rule files processed. 53734 rules successfully loaded, 0 rules failed, 0
+[22696 - Suricata-Main] 2026-12-20 14:50:19 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[22696 - Suricata-Main] 2026-12-20 14:50:19 Info: detect: 53739 signatures processed. 1302 are IP-only rules, 4556 are inspecting packet payload, 47646 inspect application layer, 108 are decoder event only
+[22786 - RX#01] 2026-12-20 14:51:20 Info: pcap: Starting file run for test_traffic.pcap
+[22786 - RX#01] 2026-12-20 14:51:20 Info: pcap: pcap file test_traffic.pcap end of file reached (pcap err code 0)
+[22696 - Suricata-Main] 2026-12-20 14:51:20 Notice: threads: Threads created -> RX: 1 W: 8 FM: 1 FR: 1   Engine started.
+[22696 - Suricata-Main] 2026-12-20 14:51:20 Notice: suricata: Signal Received.  Stopping engine.
+[22696 - Suricata-Main] 2026-12-20 14:51:21 Info: suricata: time elapsed 0.270s
+[22786 - RX#01] 2026-12-20 14:51:21 Notice: pcap: read 1 file, 3 packets, 150 bytes
+[22696 - Suricata-Main] 2026-12-20 14:51:21 Info: counters: Alerts: 3
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: cpu: CPUs/cores online: 8
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: suricata: Setting engine mode to IDS mode by default
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: exception-policy: master exception-policy set to: auto
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Warning: ioctl: Failure when trying to get MTU via ioctl for 'any': No such device (19)
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: conf: Running in live mode, activating unix socket
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: logopenfile: fast output device (regular) initialized: fast.log
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[30927 - Suricata-Main] 2026-12-20 15:23:36 Info: logopenfile: stats output device (regular) initialized: stats.log
+[30927 - Suricata-Main] 2026-12-20 15:24:10 Info: detect: 2 rule files processed. 53734 rules successfully loaded, 0 rules failed, 0
+[30927 - Suricata-Main] 2026-12-20 15:24:10 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[30927 - Suricata-Main] 2026-12-20 15:24:10 Info: detect: 53739 signatures processed. 1302 are IP-only rules, 4556 are inspecting packet payload, 47646 inspect application layer, 108 are decoder event only
+[30927 - Suricata-Main] 2026-12-20 15:25:12 Error: af-packet: any: failed to create AF_PACKET socket: Permission denied
+[30927 - Suricata-Main] 2026-12-20 15:25:12 Info: runmodes: any: creating 1 thread
+[30927 - Suricata-Main] 2026-12-20 15:25:12 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[30996 - W#01-any] 2026-12-20 15:25:12 Error: af-packet: any: failed to create socket: Permission denied
+[30996 - W#01-any] 2026-12-20 15:25:12 Error: af-packet: any: failed to init socket for interface
+[30927 - Suricata-Main] 2026-12-20 15:25:12 Error: threads: thread "W#01-any" failed to start: flags 0423
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: cpu: CPUs/cores online: 8
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: suricata: Setting engine mode to IDS mode by default
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: exception-policy: master exception-policy set to: auto
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: ioctl: lo: MTU 65536
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: conf: Running in live mode, activating unix socket
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: logopenfile: fast output device (regular) initialized: fast.log
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[31470 - Suricata-Main] 2026-12-20 15:28:08 Info: logopenfile: stats output device (regular) initialized: stats.log
+[31470 - Suricata-Main] 2026-12-20 15:28:42 Info: detect: 2 rule files processed. 53734 rules successfully loaded, 0 rules failed, 0
+[31470 - Suricata-Main] 2026-12-20 15:28:42 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[31470 - Suricata-Main] 2026-12-20 15:28:43 Info: detect: 53739 signatures processed. 1302 are IP-only rules, 4556 are inspecting packet payload, 47646 inspect application layer, 108 are decoder event only
+[31470 - Suricata-Main] 2026-12-20 15:29:44 Error: af-packet: lo: failed to create AF_PACKET socket: Permission denied
+[31470 - Suricata-Main] 2026-12-20 15:29:44 Info: runmodes: lo: creating 1 thread
+[31470 - Suricata-Main] 2026-12-20 15:29:44 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[31528 - W#01-lo] 2026-12-20 15:29:44 Error: af-packet: lo: failed to create socket: Permission denied
+[31528 - W#01-lo] 2026-12-20 15:29:44 Error: af-packet: lo: failed to init socket for interface
+[31470 - Suricata-Main] 2026-12-20 15:29:44 Error: threads: thread "W#01-lo" failed to start: flags 0423
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: cpu: CPUs/cores online: 8
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: suricata: Setting engine mode to IDS mode by default
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: exception-policy: master exception-policy set to: auto
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: ioctl: lo: MTU 65536
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: conf: Running in live mode, activating unix socket
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: logopenfile: fast output device (regular) initialized: fast.log
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[31877 - Suricata-Main] 2026-12-20 15:32:24 Info: logopenfile: stats output device (regular) initialized: stats.log
+[31877 - Suricata-Main] 2026-12-20 15:32:58 Info: detect: 2 rule files processed. 53734 rules successfully loaded, 0 rules failed, 0
+[31877 - Suricata-Main] 2026-12-20 15:32:58 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[31877 - Suricata-Main] 2026-12-20 15:32:58 Info: detect: 53739 signatures processed. 1302 are IP-only rules, 4556 are inspecting packet payload, 47646 inspect application layer, 108 are decoder event only
+[31877 - Suricata-Main] 2026-12-20 15:34:00 Info: runmodes: Using 1 live device(s).
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Info: pcap: lo: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Info: ioctl: lo: MTU 65536
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Warning: ioctl: lo: failed to get SIOCETHTOOL ioctl: Permission denied
+[31940 - RX#01-lo] 2026-12-20 15:34:00 Error: pcap: lo: could not create a new pcap handler, error lo: SIOCETHTOOL(ETHTOOL_GET_TS_INFO) ioctl failed: Permission denied
+[31877 - Suricata-Main] 2026-12-20 15:34:01 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[31877 - Suricata-Main] 2026-12-20 15:34:01 Error: threads: thread "RX#01-lo" failed to initialize: flags 0145
+[31877 - Suricata-Main] 2026-12-20 15:34:01 Error: suricata: Engine initialization failed, aborting...
+[2102 - Suricata-Main] 2026-12-20 15:39:39 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2102 - Suricata-Main] 2026-12-20 15:39:39 Info: cpu: CPUs/cores online: 8
+[2102 - Suricata-Main] 2026-12-20 15:39:39 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[2102 - Suricata-Main] 2026-12-20 15:39:39 Info: exception-policy: master exception-policy set to: auto
+[2102 - Suricata-Main] 2026-12-20 15:39:40 Info: nfq: NFQ running in standard ACCEPT/DROP mode
+[2102 - Suricata-Main] 2026-12-20 15:39:40 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[2102 - Suricata-Main] 2026-12-20 15:39:40 Info: conf: Running in live mode, activating unix socket
+[2102 - Suricata-Main] 2026-12-20 15:39:40 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2102 - Suricata-Main] 2026-12-20 15:39:40 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2102 - Suricata-Main] 2026-12-20 15:39:40 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2102 - Suricata-Main] 2026-12-20 15:40:13 Info: detect: 2 rule files processed. 53734 rules successfully loaded, 0 rules failed, 0
+[2102 - Suricata-Main] 2026-12-20 15:40:13 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2102 - Suricata-Main] 2026-12-20 15:40:14 Info: detect: 53739 signatures processed. 1302 are IP-only rules, 4556 are inspecting packet payload, 47646 inspect application layer, 108 are decoder event only
+[2158 - RX-NFQ#0] 2026-12-20 15:41:15 Error: nfq: nfq_open() failed
+[2158 - RX-NFQ#0] 2026-12-20 15:41:15 Error: nfq: nfq thread failed to initialize
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in USER mode
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: cpu: CPUs/cores online: 8
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Notice: runmodes: thread stack size of 131072 to too small: setting to 512k
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: suricata: Setting engine mode to IDS mode by default
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: exception-policy: master exception-policy set to: auto
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: coredump-config: Could not set core dump size to unlimited; it's set to the hard limit.
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: logopenfile: fast output device (regular) initialized: fast.log
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: logopenfile: stats output device (regular) initialized: stats.log
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: detect: 3 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[20915 - RX#01] 2026-12-20 19:16:24 Info: pcap: Starting file run for /public/NIDS-Project/test_traffic.pcap
+[20915 - RX#01] 2026-12-20 19:16:24 Info: pcap: pcap file /public/NIDS-Project/test_traffic.pcap end of file reached (pcap err code 0)
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Notice: threads: Threads created -> RX: 1 W: 8 FM: 1 FR: 1   Engine started.
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Notice: suricata: Signal Received.  Stopping engine.
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: suricata: time elapsed 0.126s
+[20915 - RX#01] 2026-12-20 19:16:24 Warning: pcap: 1/1th of packets have an invalid checksum, consider setting pcap-file.checksum-checks variable to no or use '-k none' option on command line.
+[20915 - RX#01] 2026-12-20 19:16:24 Notice: pcap: read 1 file, 3 packets, 150 bytes
+[20914 - Suricata-Main] 2026-12-20 19:16:24 Info: counters: Alerts: 3

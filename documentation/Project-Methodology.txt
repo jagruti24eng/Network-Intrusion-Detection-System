@@ -1,0 +1,61 @@
+PROJECT METHODOLOGY
+
+The Network Intrusion Detection System follows these steps:
+
+1. SURICATA CONFIGURATION
+Suricata is configured in the Android Terminal environment.
+
+2. RULE CREATION
+Custom detection rules are created to identify SSH connection attempts, HTTP traffic, and ICMP ping activity.
+
+3. TEST TRAFFIC GENERATION
+Python scripts are used to generate test network traffic.
+
+4. PCAP FILE CREATION
+Test network traffic is stored in a PCAP file for analysis.
+
+5. TRAFFIC ANALYSIS
+Suricata analyzes the PCAP file using the configured detection rules.
+
+6. ALERT GENERATION
+When matching network activity is detected, Suricata generates security alerts.
+
+7. LOG COLLECTION
+Detected events are stored in EVE JSON and other log files.
+
+8. REPORT GENERATION
+Python scripts process the alerts and generate security reports.
+
+9. DASHBOARD DISPLAY
+The web dashboard displays alert counts, charts, and detected security events.
+
+10. AUTOMATIC RESPONSE SIMULATION
+A Python script identifies unique source IP addresses from alerts and generates simulated block candidates. No actual IP blocking is performed.
+
+PROJECT WORKFLOW:
+
+Test Traffic
+     |
+     v
+PCAP File
+     |
+     v
+Suricata Analysis
+     |
+     v
+Custom Detection Rules
+     |
+     v
+Security Alerts
+     |
+     v
+EVE JSON Logs
+     |
+     v
+Python Reports
+     |
+     v
+Security Dashboard
+     |
+     v
+Simulated Incident Response

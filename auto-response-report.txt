@@ -1,0 +1,10 @@
+NIDS AUTOMATIC RESPONSE SIMULATION
+==================================
+
+Total Alerts: 6
+Unique Source IPs: 1
+
+BLOCK CANDIDATE: 192.0.2.10
+ACTION: SIMULATED BLOCK
+STATUS: No actual network blocking performed
+
