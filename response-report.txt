@@ -16,3 +16,18 @@ SOURCE: 192.0.2.10
 DESTINATION: 192.0.2.20
 RESPONSE: Alert recorded for manual investigation.
 
+DETECTED: NIDS ALERT - SSH Connection Attempt
+SOURCE: 192.0.2.10
+DESTINATION: 192.0.2.20
+RESPONSE: Alert recorded for manual investigation.
+
+DETECTED: NIDS ALERT - HTTP Traffic Detected
+SOURCE: 192.0.2.10
+DESTINATION: 192.0.2.20
+RESPONSE: Alert recorded for manual investigation.
+
+DETECTED: NIDS ALERT - ICMP Ping Detected
+SOURCE: 192.0.2.10
+DESTINATION: 192.0.2.20
+RESPONSE: Alert recorded for manual investigation.
+
